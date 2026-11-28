@@ -85,8 +85,7 @@ foreach ($stale in @("yuanxi-v$Version-source.zip", "yuanxi-v$Version-firmware.z
 $packageHash = (Get-FileHash -Algorithm SHA256 $zip).Hash
 Set-Content -LiteralPath (Join-Path $dist 'SHA256SUMS.txt') -Value ('{0}  {1}' -f $packageHash, (Split-Path -Leaf $zip)) -Encoding ASCII
 
-Reset-Stage $stage
-Remove-Item -LiteralPath $stage -Force
+if (Test-Path -LiteralPath $stage) { Remove-Item -LiteralPath $stage -Recurse -Force }
 
 Write-Host ("complete package : {0}" -f $zip)
 Write-Host ("checksums        : {0}" -f (Join-Path $dist 'SHA256SUMS.txt'))

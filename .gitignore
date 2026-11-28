@@ -1,0 +1,20 @@
+# Local build output and toolchains
+.pio/
+toolchain/
+dist/
+
+# Personal QA captures, reference clones and NVS backups
+artifacts/
+third_party/reference/
+*.nsr
+!tools/demo/data/frame.nsr
+*.headers
+nvs-backup.bin
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.tmp
+Thumbs.db
+.DS_Store

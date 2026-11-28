@@ -1,4 +1,4 @@
-# 鸢息网页演示
+# 鸢息（Yuanxi）墨水屏网页演示
 
 直接用浏览器打开 [yuanxi-web-demo.html](yuanxi-web-demo.html) 即可查看完整网页控制台，**不需要设备、不需要登录**。
 

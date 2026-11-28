@@ -1,11 +1,11 @@
-# 鸢息（Yuanxi）烧录产物
+# 鸢息（Yuanxi）墨水屏烧录产物
 
 当前版本：**1.3.0**
 
 ## 项目归属
 
 - 软件研发：会咬鸢的风（hyydf）
-- 固件项目：鸢息（Yuanxi）
+- 固件项目：鸢息（Yuanxi）墨水屏
 - 硬件平台：喵哎 MiaooAim ESP32-S3 4.2 英寸四色墨水屏
 - 本固件不是喵哎官方软件
 - 项目按 PolyForm Noncommercial License 1.0.0 发布，不得当作官方商业版本转售
