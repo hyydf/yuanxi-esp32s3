@@ -1,0 +1,66 @@
+[
+ {
+  "ssid": "Yuanxi-Demo",
+  "bssid": "AA:BB:CC:DD:EE:01",
+  "rssi": -46,
+  "channel": 6,
+  "open": false,
+  "hidden": false
+ },
+ {
+  "ssid": "Office-5G",
+  "bssid": "AA:BB:CC:DD:EE:02",
+  "rssi": -54,
+  "channel": 11,
+  "open": false,
+  "hidden": false
+ },
+ {
+  "ssid": "Neighbor-A",
+  "bssid": "AA:BB:CC:DD:EE:03",
+  "rssi": -62,
+  "channel": 1,
+  "open": false,
+  "hidden": false
+ },
+ {
+  "ssid": "Neighbor-B",
+  "bssid": "AA:BB:CC:DD:EE:04",
+  "rssi": -70,
+  "channel": 6,
+  "open": false,
+  "hidden": false
+ },
+ {
+  "ssid": "Guest-WiFi",
+  "bssid": "AA:BB:CC:DD:EE:05",
+  "rssi": -75,
+  "channel": 11,
+  "open": true,
+  "hidden": false
+ },
+ {
+  "ssid": "Lab-2.4G",
+  "bssid": "AA:BB:CC:DD:EE:06",
+  "rssi": -80,
+  "channel": 3,
+  "open": false,
+  "hidden": false
+ },
+ {
+  "ssid": "(隐藏网络)",
+  "bssid": "AA:BB:CC:DD:EE:07",
+  "rssi": -83,
+  "channel": 13,
+  "open": false,
+  "hidden": true
+ },
+ {
+  "ssid": "Neighbor-C",
+  "bssid": "AA:BB:CC:DD:EE:08",
+  "rssi": -88,
+  "channel": 8,
+  "open": false,
+  "hidden": false
+ }
+]

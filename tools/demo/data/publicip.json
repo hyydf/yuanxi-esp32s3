@@ -1,0 +1,9 @@
+{
+ "valid": true,
+ "ip": "203.0.113.10",
+ "city": "北京",
+ "countryCode": "CN",
+ "isp": "Example ISP",
+ "lat": 39.9042,
+ "lon": 116.4074
+}

@@ -1,0 +1,20 @@
+{
+ "config": {
+  "enabled": true,
+  "apiBase": "https://api.deepseek.com",
+  "hasKey": true,
+  "refreshIntervalSeconds": 10800
+ },
+ "state": {
+  "valid": true,
+  "busy": false,
+  "available": true,
+  "totalBalance": 12.34,
+  "grantedBalance": 2.34,
+  "toppedUpBalance": 10.0,
+  "currency": "CNY",
+  "error": "",
+  "updatedAt": "12:00",
+  "revision": 2
+ }
+}
